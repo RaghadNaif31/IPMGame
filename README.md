@@ -1,2 +1,0 @@
-# IPM Hand Tracking Game
-Upload all five files to the root of a GitHub repository. Enable GitHub Pages from main / (root). Open the HTTPS site and press START GAME, then allow camera access. Raise only your index finger to jump; Space also works. The original layout is unchanged. MediaPipe loads from a CDN, so internet access is required. Scores are local to the browser. Camera frames are processed locally.
